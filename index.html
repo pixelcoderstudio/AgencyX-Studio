@@ -1,0 +1,53 @@
+<!doctype html>
+<html lang="en" class="dark">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>AgencyX — Creative Ideas. Digital Excellence.</title>
+    <meta
+      name="description"
+      content="AgencyX is an award-caliber creative studio helping ambitious brands grow through strategy, branding, UI/UX design, and digital innovation."
+    />
+    <meta name="theme-color" content="#090909" />
+    <meta name="color-scheme" content="dark light" />
+    <meta name="author" content="PixelCoderStudio" />
+
+    <!-- Open Graph / social previews -->
+    <meta property="og:type" content="website" />
+    <meta property="og:site_name" content="AgencyX Studio" />
+    <meta property="og:title" content="AgencyX — Creative Ideas. Digital Excellence." />
+    <meta property="og:url" content="https://agencyx.studio/" />
+    <meta property="og:image" content="https://images.pexels.com/photos/40284658/pexels-photo-40284658.jpeg?auto=compress&amp;cs=tinysrgb&amp;fit=crop&amp;h=630&amp;w=1200" />
+    <meta property="og:image:alt" content="AgencyX abstract creative studio campaign visual" />
+    <meta
+      property="og:description"
+      content="Strategy, branding, UI/UX design, motion and web development for ambitious brands."
+    />
+    <meta name="twitter:card" content="summary_large_image" />
+    <meta name="twitter:title" content="AgencyX — Creative Ideas. Digital Excellence." />
+    <meta name="twitter:image" content="https://images.pexels.com/photos/40284658/pexels-photo-40284658.jpeg?auto=compress&amp;cs=tinysrgb&amp;fit=crop&amp;h=630&amp;w=1200" />
+    <meta name="twitter:description" content="Strategy, branding, UI/UX design, motion and web development for ambitious brands." />
+
+    <link rel="icon" type="image/svg+xml" href="/icons/favicon.svg" />
+
+    <!-- Apply saved theme before first paint (prevents a dark -> light flash) -->
+    <script>
+      try {
+        if (localStorage.getItem('agencyx-theme-mode') === 'light') {
+          document.documentElement.classList.remove('dark');
+        }
+      } catch (e) {}
+    </script>
+
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Space+Grotesk:wght@400;500;600;700&display=swap"
+      rel="stylesheet"
+    />
+  </head>
+  <body>
+    <div id="root"></div>
+    <script type="module" src="/src/main.tsx"></script>
+  </body>
+</html>
